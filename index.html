@@ -1,74 +1,98 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CV - Gaci Amine</title>
-  <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8">
+    <title>Home - Amine Gaci</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <div class="cv-container">
-    <header class="cv-header">
-      <h1>Gaci Amine</h1>
-      <p class="subtitle">Étudiant</p>
-      <ul class="contact-info">
-        <li>amine.gaci@ens.uvsq.fr</li>
-        <li>07 xx xx xx xx</li>
-        <li>Dreux, France</li>
-      </ul>
+
+    <!-- En-tête et menu de navigation communs aux pages -->
+    <header class="site-header">
+
+        <a class="site-name" href="index.html">Amine Gaci</a>
+
+        <nav class="site-nav">
+            <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="cv.html">My CV</a></li>
+                <li><a href="hobbies.html">My Hobbies</a></li>
+                <li><a href="books.html">Books &amp; Films</a></li>
+                <li><a href="town.html">My Town</a></li>
+                <li><a href="iut.html">My IUT</a></li>
+            </ul>
+        </nav>
+
     </header>
 
-    <main class="cv-body">
-      <section class="cv-section">
-        <h2>Profil</h2>
-        <p>
-          Étudiant motivé en réseau, curieux et rigoureux, à la recherche d'une alternance
-          pour mettre en pratique mes bases en développement web et travail en équipe.
-        </p>
-      </section>
+    <!-- Organisation de l'accueil en deux parties -->
+    <main class="home-layout">
 
-      <section class="cv-section">
-        <h2>Expériences</h2>
-        <div class="item">
-          <div class="item-header">
-            <h3>Stagiaire Développeur Web</h3>
-            <span class="date">2025 - 2026</span>
-          </div>
-          <p class="place">Atelier Troyes</p>
-          <p>Création de pages vitrines responsives en HTML et CSS et correction de bugs mineurs.</p>
-        </div>
+        <!-- Présentation personnelle -->
+        <section class="introduction">
 
-        <div class="item">
-          <div class="item-header">
-            <h3>Agent de sécurité APS</h3>
-            <span class="date">Été 2026</span>
-          </div>
-          <p class="place">Security</p>
-          <p>Accueil du personnel, surveillance des livraisons, bien-être du chantier.</p>
-        </div>
-      </section>
+            <h1>Hi, I'm Amine Gaci.</h1>
 
-      <section class="cv-section">
-        <h2>Formation</h2>
-        <div class="item">
-          <div class="item-header">
-            <h3>BUT Réseau</h3>
-            <span class="date">2027 - Présent</span>
-          </div>
-          <p class="place">IUT de Velizy</p>
-        </div>
-      </section>
+            <h2>Networks and Telecommunications Student</h2>
 
-      <section class="cv-section">
-        <h2>Compétences</h2>
-        <ul class="skills-list">
-          <li>HTML5 &amp; CSS3</li>
-          <li>Git / GitHub</li>
-          <li>Travail en équipe</li>
-          <li>Anglais (niveau C1)</li>
-        </ul>
-      </section>
+            <p>
+                I am a first-year Networks and Telecommunications
+                student at the IUT of Vélizy.
+            </p>
+
+            <p>
+                Through this website, you can discover my educational
+                background, personal interests, favourite works,
+                hometown and university.
+            </p>
+
+            <a class="main-button" href="cv.html">
+                Discover my CV
+            </a>
+
+        </section>
+
+        <!-- Carte interactive permettant d'accéder aux pages My Town et My IUT -->
+        <section class="map-section">
+
+            <h2>Where I live and study</h2>
+
+            <p>Click on a red dot to discover Dreux or Vélizy.</p>
+
+            <img src="images/france.webp"
+                 alt="Map of France showing Dreux and Vélizy"
+                 width="587"
+                 height="537"
+                 usemap="#france-map">
+
+            <!-- Définition des deux zones circulaires cliquables -->
+            <map name="france-map">
+
+                <area shape="circle"
+                      coords="267,144,12"
+                      href="town.html"
+                      alt="Dreux"
+                      title="Dreux - My Town">
+
+                <area shape="circle"
+                      coords="300,137,12"
+                      href="iut.html"
+                      alt="Vélizy"
+                      title="Vélizy - My IUT">
+
+            </map>
+
+        </section>
+
     </main>
-  </div>
+
+    <!-- Pied de page commun -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Amine Gaci</p>
+    </footer>
+
 </body>
+
 </html>

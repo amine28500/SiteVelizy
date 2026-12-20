@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Books and Films - Amine Gaci</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- En-tête et menu de navigation -->
+    <header class="site-header">
+
+        <a class="site-name" href="index.html">Amine Gaci</a>
+
+        <nav class="site-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cv.html">My CV</a></li>
+                <li><a href="hobbies.html">My Hobbies</a></li>
+                <li><a href="books.html" aria-current="page">Books &amp; Films</a></li>
+                <li><a href="town.html">My Town</a></li>
+                <li><a href="iut.html">My IUT</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <h1>My Favourite Books and Films</h1>
+
+        <!-- Carrousel contenant le livre et le film préférés -->
+        <section class="carousel" aria-label="Favourite works">
+
+            <!-- Boutons radio permettant de sélectionner une diapositive -->
+            <input class="carousel-choice"
+                   type="radio"
+                   name="carousel"
+                   id="book-slide"
+                   aria-label="Favourite book"
+                   checked>
+
+            <input class="carousel-choice"
+                   type="radio"
+                   name="carousel"
+                   id="film-slide"
+                   aria-label="Favourite film">
+
+            <!-- Bloc contenant les deux diapositives du carrousel -->
+            <section class="carousel-track" aria-label="Book and film">
+
+                <!-- Première diapositive : image à gauche et texte à droite -->
+                <article class="slide book-slide">
+
+                    <!-- Couverture du livre et sa légende -->
+                    <figure class="work-cover">
+
+                        <img src="images/no-longer-human.webp"
+                             alt="Cover of No Longer Human by Osamu Dazai">
+
+                        <figcaption>Osamu Dazai, 1948</figcaption>
+
+                    </figure>
+
+                    <!-- Présentation et appréciation personnelle du livre -->
+                    <section class="work-text">
+
+                        <h2>No Longer Human</h2>
+
+                        <p>
+                            No Longer Human, written by Osamu Dazai,
+                            follows Yōzō, a young man who feels unable
+                            to understand other people or find his place
+                            in society. To hide his discomfort, he pretends
+                            to be cheerful and entertaining, even though
+                            he feels increasingly isolated. Through his
+                            personal reflections, the novel explores
+                            identity, loneliness and the difficulty of
+                            being oneself in front of others.
+                        </p>
+
+                        <p>
+                            What I particularly like about this book
+                            is that I could relate to certain aspects
+                            of the main character. His feelings and
+                            questions genuinely moved me. I also
+                            appreciated the depth with which Dazai
+                            develops the character's thoughts and emotions.
+                            The novel does not simply tell a story;
+                            it encourages readers to reflect on their own
+                            relationships and the way they present
+                            themselves to society.
+                        </p>
+
+                    </section>
+
+                </article>
+
+                <!-- Deuxième diapositive : texte à gauche et image à droite -->
+                <article class="slide film-slide">
+
+                    <!-- Présentation et appréciation personnelle du film -->
+                    <section class="work-text">
+
+                        <h2>The Godfather Part II</h2>
+
+                        <p>
+                            The Godfather Part II, directed by Francis
+                            Ford Coppola, follows two generations of
+                            the Corleone family in different periods.
+                            One storyline shows young Vito Corleone's
+                            rise to power, while the other follows his
+                            son Michael as he struggles to maintain his
+                            family's criminal empire. The parallel
+                            between their lives reveals how their
+                            choices affect their families.
+                        </p>
+
+                        <p>
+                            Beyond the story itself, I particularly
+                            enjoy the performances of Al Pacino,
+                            Robert De Niro and John Cazale, who plays
+                            Fredo. Their acting gives the characters
+                            remarkable emotional depth. I also find
+                            it fascinating that the film explores
+                            family relationships through the world
+                            of the mafia. Its treatment of loyalty,
+                            betrayal, ambition and family bonds makes
+                            it much more than a crime film.
+                            It stayed with me afterwards.
+                        </p>
+
+                    </section>
+
+                    <!-- Affiche du film et sa légende -->
+                    <figure class="work-cover">
+
+                        <img src="images/godfather-2.webp"
+                             alt="Poster of The Godfather Part II">
+
+                        <figcaption>Francis Ford Coppola, 1974</figcaption>
+
+                    </figure>
+
+                </article>
+
+            </section>
+
+            <!-- Commandes associées aux boutons radio pour changer de diapositive -->
+            <nav class="carousel-controls" aria-label="Carousel controls">
+
+                <label for="book-slide">&larr; Book</label>
+                <label for="film-slide">Film &rarr;</label>
+
+            </nav>
+
+        </section>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Amine Gaci</p>
+    </footer>
+
+</body>
+
+</html>

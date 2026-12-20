@@ -1,133 +1,530 @@
+/* Réinitialisation des marges et des dimensions */
+
 * {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
+
+
+/* Style général du site */
 
 body {
-  font-family: Arial, Helvetica, sans-serif;
-  background-color: #f3f5f8;
-  color: #1f2937;
-  line-height: 1.5;
-  padding: 24px;
-}
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F7F7F5;
+    color: #252525;
+    line-height: 1.6;
 
-.cv-container {
-  max-width: 800px;
-  margin: 0 auto;
-  background-color: #ffffff;
-  border-radius: 8px;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
-  overflow: hidden;
-}
+    min-height: 100vh;
+    min-width: 1160px;
 
-.cv-header {
-  background-color: #1e3a5f;
-  color: #ffffff;
-  padding: 28px 32px;
-}
-
-.cv-header h1 {
-  font-size: 2rem;
-  margin-bottom: 4px;
-}
-
-.subtitle {
-  font-size: 1.05rem;
-  color: #cbd5e1;
-  margin-bottom: 14px;
-}
-
-.contact-info {
-  list-style: none;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 16px;
-  font-size: 0.9rem;
-}
-
-.cv-body {
-  padding: 28px 32px;
-}
-
-.cv-section {
-  margin-bottom: 24px;
-}
-
-.cv-section:last-child {
-  margin-bottom: 0;
-}
-
-.cv-section h2 {
-  font-size: 1.15rem;
-  color: #1e3a5f;
-  border-bottom: 2px solid #e5e7eb;
-  padding-bottom: 6px;
-  margin-bottom: 14px;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-}
-
-.item {
-  margin-bottom: 14px;
-}
-
-.item:last-child {
-  margin-bottom: 0;
-}
-
-.item-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 12px;
-}
-
-.item-header h3 {
-  font-size: 1rem;
-  color: #111827;
-}
-
-.date {
-  font-size: 0.85rem;
-  color: #6b7280;
-  white-space: nowrap;
-}
-
-.place {
-  font-size: 0.92rem;
-  font-weight: bold;
-  color: #4b5563;
-  margin-bottom: 4px;
-}
-
-.skills-list {
-  list-style: none;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-.skills-list li {
-  background-color: #eff6ff;
-  color: #1e3a5f;
-  padding: 6px 12px;
-  border-radius: 999px;
-  font-size: 0.9rem;
-}
-
-@media (max-width: 600px) {
-  body {
-    padding: 12px;
-  }
-
-  .cv-header,
-  .cv-body {
-    padding: 20px;
-  }
-
-  .item-header {
+    display: flex;
     flex-direction: column;
-    gap: 2px;
-  }
+}
+
+
+/* Titres et paragraphes */
+
+h1 {
+    font-size: 36px;
+    color: #012169;
+    margin-bottom: 25px;
+}
+
+h2 {
+    font-size: 25px;
+    color: #012169;
+    margin-bottom: 15px;
+}
+
+h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+a {
+    text-decoration: none;
+    color: #012169;
+}
+
+a:hover {
+    color: #C8102E;
+}
+
+
+/* En-tête commun à toutes les pages */
+
+.site-header {
+    background-color: #012169;
+    padding: 20px 40px;
+    border-bottom: 4px solid #C8102E;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* Nom affiché à gauche du menu */
+
+.site-name {
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+}
+
+.site-name:hover {
+    color: #FFB8C3;
+}
+
+
+/* Organisation horizontale du menu de navigation */
+
+.site-nav ul {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    list-style: none;
+}
+
+.site-nav a {
+    display: block;
+    padding: 10px 15px;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+
+    transition: background-color 0.3s;
+}
+
+
+/* Effet au survol des liens du menu */
+
+.site-nav a:hover {
+    background-color: #C8102E;
+    color: white;
+}
+
+
+/* Mise en évidence de la page actuelle */
+
+.site-nav a[aria-current="page"] {
+    background-color: #C8102E;
+}
+
+
+/* Contenu principal commun aux pages */
+
+main {
+    width: 1120px;
+    margin: 0 auto;
+    padding: 45px 0;
+
+    flex: 1;
+}
+
+
+/* Pied de page commun */
+
+.site-footer {
+    background-color: #012169;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-top: 4px solid #C8102E;
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+
+/* PAGE D'ACCUEIL                */
+
+
+/* Placement de la présentation et de la carte côte à côte */
+
+.home-layout {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 45px;
+}
+
+
+/* Présentation personnelle à gauche */
+
+.introduction {
+    flex: 1;
+}
+
+.introduction h1 {
+    font-size: 48px;
+    line-height: 1.2;
+}
+
+.introduction h2 {
+    font-size: 22px;
+    color: #C8102E;
+}
+
+.introduction p {
+    font-size: 17px;
+}
+
+
+/* Bouton permettant d'accéder au CV */
+
+.main-button {
+    display: inline-block;
+    background-color: #012169;
+    color: white;
+
+    padding: 13px 22px;
+    border-radius: 6px;
+    margin-top: 15px;
+
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.main-button:hover {
+    background-color: #C8102E;
+    color: white;
+}
+
+
+/* Bloc contenant la carte interactive */
+
+.map-section {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #DDDDDD;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.map-section img {
+    display: block;
+    width: 587px;
+    height: 537px;
+}
+
+
+/* PAGE CV                       */
+
+
+/* Organisation du CV en deux colonnes */
+
+.cv-layout {
+    display: flex;
+    align-items: stretch;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: white;
+    box-shadow: 0 3px 12px #DDDDDD;
+}
+
+
+/* Colonne de gauche contenant les informations personnelles */
+
+.cv-sidebar {
+    width: 320px;
+    flex-shrink: 0;
+
+    background-color: #012169;
+    color: white;
+    padding: 30px 25px;
+}
+
+.cv-sidebar h2 {
+    color: white;
+    text-align: center;
+}
+
+.cv-sidebar h3 {
+    border-bottom: 1px solid white;
+    padding-bottom: 8px;
+}
+
+.cv-sidebar section {
+    margin-top: 30px;
+}
+
+.cv-sidebar ul {
+    padding-left: 20px;
+}
+
+.cv-sidebar a {
+    color: white;
+    overflow-wrap: break-word;
+}
+
+.cv-sidebar a:hover {
+    color: #FFB8C3;
+}
+
+
+/* Photo de profil circulaire */
+
+.profile-picture {
+    display: block;
+    width: 170px;
+    height: 170px;
+
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid white;
+
+    margin: 0 auto 20px;
+}
+
+
+/* Colonne de droite contenant le parcours et les compétences */
+
+.cv-content {
+    flex: 1;
+    padding: 35px;
+}
+
+.cv-content h2 {
+    border-bottom: 2px solid #012169;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+.cv-content section {
+    margin-bottom: 35px;
+}
+
+.cv-content ul {
+    padding-left: 22px;
+}
+
+.cv-content li {
+    margin-bottom: 7px;
+}
+
+
+/* Présentation chronologique des formations */
+
+.timeline {
+    list-style: none;
+}
+
+.timeline li {
+    border-left: 3px solid #C8102E;
+    padding-left: 18px;
+    padding-bottom: 15px;
+}
+
+.timeline h3 {
+    color: #C8102E;
+}
+
+.timeline p {
+    margin-bottom: 5px;
+}
+
+
+/* Listes de compétences techniques */
+
+.skill-list {
+    margin-bottom: 20px;
+}
+
+.skill-list li::marker {
+    color: #C8102E;
+}
+
+
+/* ============================= */
+/* PAGES MULTIMÉDIAS             */
+/* ============================= */
+
+
+/* Présentation commune aux pages Hobbies, Town et IUT */
+
+.media-page {
+    text-align: center;
+}
+
+.media-page > p {
+    width: 850px;
+    margin: 15px auto;
+    font-size: 17px;
+}
+
+
+/* Bloc contenant les lecteurs audio et vidéo */
+
+.media-player {
+    background-color: white;
+
+    padding: 30px;
+    margin: 35px auto;
+
+    border: 1px solid #DDDDDD;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #DDDDDD;
+}
+
+.media-player h2 {
+    margin-bottom: 25px;
+}
+
+.media-player video {
+    display: block;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+
+.media-player iframe {
+    display: block;
+    margin: 0 auto;
+    border: none;
+    border-radius: 8px;
+}
+
+.media-player audio {
+    width: 650px;
+    margin: 20px auto;
+}
+
+
+/* PAGE BOOKS AND FILMS          */
+
+
+/* Conteneur principal du carrousel */
+
+.carousel {
+    background-color: white;
+    padding: 35px;
+
+    border: 1px solid #DDDDDD;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #DDDDDD;
+}
+
+
+/* Masquage visuel des boutons radio */
+
+.carousel-choice {
+    position: absolute;
+    opacity: 0;
+}
+
+
+/* Les deux diapositives sont masquées par défaut */
+
+.slide {
+    display: none;
+    align-items: center;
+    gap: 45px;
+    min-height: 450px;
+}
+
+
+/* Affichage de la diapositive correspondant au bouton radio sélectionné */
+
+#book-slide:checked ~ .carousel-track .book-slide {
+    display: flex;
+}
+
+#film-slide:checked ~ .carousel-track .film-slide {
+    display: flex;
+}
+
+
+/* Bloc contenant la couverture ou l'affiche */
+
+.work-cover {
+    width: 300px;
+    flex-shrink: 0;
+    text-align: center;
+}
+
+.work-cover img {
+    width: 100%;
+    border-radius: 5px;
+    box-shadow: 0 4px 12px #CCCCCC;
+}
+
+.work-cover figcaption {
+    margin-top: 12px;
+    color: #666666;
+    font-style: italic;
+}
+
+
+/* Bloc contenant la présentation de l'œuvre */
+
+.work-text {
+    flex: 1;
+}
+
+.work-text h2 {
+    font-size: 30px;
+    border-bottom: 2px solid #C8102E;
+    padding-bottom: 12px;
+}
+
+.work-text p {
+    font-size: 17px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+
+/* Commandes permettant de changer de diapositive */
+
+.carousel-controls {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.carousel-controls label {
+    background-color: #012169;
+    color: white;
+
+    padding: 12px 25px;
+    border-radius: 6px;
+
+    cursor: pointer;
+    font-weight: bold;
+
+    transition: background-color 0.3s;
+}
+
+
+/* Effet au survol des commandes du carrousel */
+
+.carousel-controls label:hover {
+    background-color: #C8102E;
+}
+
+
+/* Mise en évidence de la diapositive sélectionnée */
+
+#book-slide:checked ~ .carousel-controls label[for="book-slide"] {
+    background-color: #C8102E;
+}
+
+#film-slide:checked ~ .carousel-controls label[for="film-slide"] {
+    background-color: #C8102E;
+}
+
+
+/* Indication de la sélection au clavier */
+
+#book-slide:focus ~ .carousel-controls label[for="book-slide"],
+#film-slide:focus ~ .carousel-controls label[for="film-slide"] {
+    outline: 2px solid #012169;
+    outline-offset: 4px;
 }
